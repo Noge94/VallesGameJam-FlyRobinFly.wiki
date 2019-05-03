@@ -43,5 +43,5 @@ Hem de destruir tantes naus alienígenes com puguem i arribar el més amunt poss
   * Marcador de alçada
   * Marcador Punts
   * La mida de la bombolla que rodeja el cap del cavaller, es el marcador d'aire. Pot parpellejar a vermell quan està a punt de acabar.
-* ** High Scores**:
+* **High Scores**:
   * Màximes puntuacions. O es pot mostrar a la pantalla de títol.
