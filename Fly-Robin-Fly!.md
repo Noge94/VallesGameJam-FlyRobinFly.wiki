@@ -36,4 +36,12 @@ Hem de destruir tantes naus alienígenes com puguem i arribar el més amunt poss
 * Es pot controlar dreta-esquerra en tot moment amb certa inèrcia.
 * Ataca a les naus aliens quan s'enganxa a elles i les explota.
 
-#
+# Escenes de joc
+* **Pantalla principal de començar**:
+  * Títol del joc. Pot ser la mateixa on hi ha l'arbre llançador.
+* **Joc**:
+  * Marcador de alçada
+  * Marcador Punts
+  * La mida de la bombolla que rodeja el cap del cavaller, es el marcador d'aire. Pot parpellejar a vermell quan està a punt de acabar.
+* ** High Scores**:
+  * Màximes puntuacions. O es pot mostrar a la pantalla de títol.
